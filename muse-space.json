@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "桌游合集",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "桌游",
+    "双六",
+    "AI对战"
+  ],
+  "summary": "双六、宝石兑换、扑克大富翁，三款桌游和AI对战",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
